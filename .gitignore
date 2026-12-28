@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build & generated artifacts
+dist/
+dist-ssr/
+backend/src/generated/
+coverage/
+playwright-report/
+test-results/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store

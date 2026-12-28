@@ -1,0 +1,20 @@
+{
+  "name": "fasalio-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fasalio — Direct Farmer-to-Buyer Agricultural Marketplace with Competitive Offer Comparison, Atomic Inventory Reservations & Role Portals",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "lint": "cd backend && npm run lint",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "cd backend && npm run test",
+    "test:frontend": "cd frontend && npm run test",
+    "test:qa": "cd backend && npm run test:qa",
+    "db:validate": "cd backend && npm run db:validate",
+    "db:migrate": "cd backend && npx prisma migrate deploy",
+    "db:seed": "cd backend && npm run db:seed"
+  }
+}
