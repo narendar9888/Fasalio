@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #174d36;
+  --color-primary-hover: #113b29;
+  --color-secondary: #65a765;
+  --color-light-green: #eaf3e9;
+  --color-harvest: #e9b949;
+  --color-ivory: #f8f7f0;
+  --color-surface: #ffffff;
+  --color-ink: #202820;
+  --color-muted: #747d75;
+  --color-border: #e7eae4;
+  --color-danger: #dc4545;
+  --color-success: #278451;
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #f8f7f0;
+    color: #202820;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Subtle neutral scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f8f7f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #cfd5cb;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa39a;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.fasalio-card {
+  background-color: #ffffff;
+  border: 1px solid #e7eae4;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(32, 40, 32, 0.03);
+}
+
+.fasalio-card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.fasalio-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: #cfd8cb;
+  box-shadow: 0 8px 20px -6px rgba(23, 77, 54, 0.09);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
